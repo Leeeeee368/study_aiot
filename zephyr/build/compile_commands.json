@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/smf.dir/src/main.c.o -c /home/cat/soft/zephyr/src/main.c",
+  "file": "/home/cat/soft/zephyr/src/main.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/smf.dir/include/smf/src/smf.c.o -c /home/cat/soft/zephyr/include/smf/src/smf.c",
+  "file": "/home/cat/soft/zephyr/include/smf/src/smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/smf.dir/src/cmd_parser_smf.c.o -c /home/cat/soft/zephyr/src/cmd_parser_smf.c",
+  "file": "/home/cat/soft/zephyr/src/cmd_parser_smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step1_flat_smf.dir/src/tutorial/step1_flat_smf.c.o -c /home/cat/soft/zephyr/src/tutorial/step1_flat_smf.c",
+  "file": "/home/cat/soft/zephyr/src/tutorial/step1_flat_smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step1_flat_smf.dir/include/smf/src/smf.c.o -c /home/cat/soft/zephyr/include/smf/src/smf.c",
+  "file": "/home/cat/soft/zephyr/include/smf/src/smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step1_flat_smf.dir/src/cmd_parser_smf.c.o -c /home/cat/soft/zephyr/src/cmd_parser_smf.c",
+  "file": "/home/cat/soft/zephyr/src/cmd_parser_smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step2_hierarchical.dir/src/tutorial/step2_hierarchical.c.o -c /home/cat/soft/zephyr/src/tutorial/step2_hierarchical.c",
+  "file": "/home/cat/soft/zephyr/src/tutorial/step2_hierarchical.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step2_hierarchical.dir/include/smf/src/smf.c.o -c /home/cat/soft/zephyr/include/smf/src/smf.c",
+  "file": "/home/cat/soft/zephyr/include/smf/src/smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step2_hierarchical.dir/src/cmd_parser_smf.c.o -c /home/cat/soft/zephyr/src/cmd_parser_smf.c",
+  "file": "/home/cat/soft/zephyr/src/cmd_parser_smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step3_event_driven.dir/src/tutorial/step3_event_driven.c.o -c /home/cat/soft/zephyr/src/tutorial/step3_event_driven.c",
+  "file": "/home/cat/soft/zephyr/src/tutorial/step3_event_driven.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step3_event_driven.dir/include/smf/src/smf.c.o -c /home/cat/soft/zephyr/include/smf/src/smf.c",
+  "file": "/home/cat/soft/zephyr/include/smf/src/smf.c"
+},
+{
+  "directory": "/home/cat/soft/zephyr/build",
+  "command": "/usr/bin/cc -DHAS_RKNN -D_GNU_SOURCE -D_LINUX_ -D_REENTRANT -I/home/cat/soft/zephyr/include/smf/include -I/home/cat/soft/zephyr/src -I/home/cat/soft/zephyr/src/tutorial  -Wno-error=stringop-overflow -g -std=gnu11 -o CMakeFiles/step3_event_driven.dir/src/cmd_parser_smf.c.o -c /home/cat/soft/zephyr/src/cmd_parser_smf.c",
+  "file": "/home/cat/soft/zephyr/src/cmd_parser_smf.c"
+}
+]

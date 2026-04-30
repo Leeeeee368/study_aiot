@@ -1,0 +1,1 @@
+/usr/bin/cc  -Wno-error=stringop-overflow -g CMakeFiles/step2_hierarchical.dir/src/tutorial/step2_hierarchical.c.o CMakeFiles/step2_hierarchical.dir/include/smf/src/smf.c.o CMakeFiles/step2_hierarchical.dir/src/cmd_parser_smf.c.o -o step2_hierarchical 

@@ -1,0 +1,1 @@
+/usr/bin/cc  -Wno-error=stringop-overflow -g CMakeFiles/step1_flat_smf.dir/src/tutorial/step1_flat_smf.c.o CMakeFiles/step1_flat_smf.dir/include/smf/src/smf.c.o CMakeFiles/step1_flat_smf.dir/src/cmd_parser_smf.c.o -o step1_flat_smf 
