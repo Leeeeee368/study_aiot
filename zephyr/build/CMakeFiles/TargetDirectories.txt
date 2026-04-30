@@ -1,6 +1,0 @@
-/home/cat/soft/zephyr/build/CMakeFiles/smf.dir
-/home/cat/soft/zephyr/build/CMakeFiles/step1_flat_smf.dir
-/home/cat/soft/zephyr/build/CMakeFiles/step2_hierarchical.dir
-/home/cat/soft/zephyr/build/CMakeFiles/step3_event_driven.dir
-/home/cat/soft/zephyr/build/CMakeFiles/edit_cache.dir
-/home/cat/soft/zephyr/build/CMakeFiles/rebuild_cache.dir

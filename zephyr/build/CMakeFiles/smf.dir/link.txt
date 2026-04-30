@@ -1,1 +1,0 @@
-/usr/bin/cc  -Wno-error=stringop-overflow -g CMakeFiles/smf.dir/src/main.c.o CMakeFiles/smf.dir/include/smf/src/smf.c.o CMakeFiles/smf.dir/src/cmd_parser_smf.c.o -o smf 

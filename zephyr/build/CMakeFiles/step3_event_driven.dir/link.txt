@@ -1,1 +1,0 @@
-/usr/bin/cc  -Wno-error=stringop-overflow -g CMakeFiles/step3_event_driven.dir/src/tutorial/step3_event_driven.c.o CMakeFiles/step3_event_driven.dir/include/smf/src/smf.c.o CMakeFiles/step3_event_driven.dir/src/cmd_parser_smf.c.o -o step3_event_driven  -lpthread 
